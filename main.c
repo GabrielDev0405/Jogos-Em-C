@@ -103,7 +103,7 @@ int main(int argc, char *argv[]) {
 				printf("\nResposta Errada\n\n");
 				printf("A resposta certa era 1977\n\n");
 			}
-			system("cls");
+			
 			printf("Parabens voce finalizou o jogo de perguntas e respostas!! \n\nVoce acertou %d de %d perguntas \n\nQuer jogar novamente: S = sim N = nao\n",acertos,total);
 			scanf(" %c",&escolhapr);
 			system("cls");
