@@ -39,6 +39,7 @@ int main(int argc, char *argv[]) {
 			
 			else{
 				printf("\nResposta Errada\n\n");
+				printf("A resposta certa era Luke\n\n");
 			}
 			
 			
@@ -54,6 +55,8 @@ int main(int argc, char *argv[]) {
 			
 			else{
 				printf("\nResposta Errada\n\n");
+				printf("A resposta certa era Darth Vader\n\n");
+				
 			}
 			
 			printf("Pergunta 3\n");
@@ -68,6 +71,7 @@ int main(int argc, char *argv[]) {
 			
 			else{
 				printf("\nResposta Errada\n\n");
+				printf("A resposta certa Tatooine\n\n");
 			}
 			
 			printf("Pergunta 4\n");
@@ -82,6 +86,7 @@ int main(int argc, char *argv[]) {
 			
 			else{
 				printf("\nResposta Errada\n\n");
+				printf("A resposta certa era padawan\n\n");
 			}
 			
 			printf("Pergunta 5\n");
@@ -96,6 +101,7 @@ int main(int argc, char *argv[]) {
 			
 			else{
 				printf("\nResposta Errada\n\n");
+				printf("A resposta certa era 1977\n\n");
 			}
 			system("cls");
 			printf("Parabens voce finalizou o jogo de perguntas e respostas!! \n\nVoce acertou %d de %d perguntas \n\nQuer jogar novamente: S = sim N = nao\n",acertos,total);
