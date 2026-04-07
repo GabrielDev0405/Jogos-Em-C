@@ -1,5 +1,5 @@
 # Jogos-Em-C
-Este projeto, desenvolvi junto com a minha dupla Maria emanuelle (jean) 3 mini jogos na linguagem C para exercitar diversos
+Este projeto, desenvolvi junto com a minha dupla Maria emanuele (jean) 3 mini jogos na linguagem C para exercitar diversos
 conhecimentos de programação que estamos aprendendo agora no primeiro periodo da faculdade, o projeto consiste em um menu que contem as 3 opções de jogos como se fosse um arcade e tambem uma opção de sair, os 3 jogos são
 1 - Perguntas e respostas, 2 - Cobra na Caixa e 3 - Gousmas war.
 
